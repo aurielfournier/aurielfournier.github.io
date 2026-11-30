@@ -6,7 +6,7 @@ permalink: /about/
 
 I'm the Director of [Forbes Biological Station](https://forbes-bio-station.inhs.illinois.edu/) and an Associate Research Scientist, Wetland Bird Ecologist with the [Illinois Natural History Survey](inhs.illinois.edu/).
 
-<img align="right" src="https://raw.githubusercontent.com/aurielfournier/aurielfournier.github.io/master/images/DSC_3871%20under100kb.jpg" width="441" height="677">
+<img align="right" src="https://github.com/aurielfournier/aurielfournier.github.io/blob/master/images/Fournier_Auriel-261112-FZ-001-1536x1024_FredZwicky.jpg?raw=true" width="441" height="677">
 
 I'm an **applied conservation ecologist**, which basically means that I do scientific work to solve a problem or answer a question that comes from the natural resource management community. Usually, that involves at least two of three things: birds, wetlands or decision making.
 
